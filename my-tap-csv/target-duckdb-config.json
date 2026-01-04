@@ -1,0 +1,4 @@
+{
+  "path": "./database.duckdb",
+  "default_target_schema": "main"
+}

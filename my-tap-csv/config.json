@@ -1,0 +1,5 @@
+{
+  "filepath": "./sales_data.csv",
+  "stream_name": "sales_data",
+  "primary_key": "sale_id"
+}
